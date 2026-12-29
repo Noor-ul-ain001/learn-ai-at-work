@@ -1,0 +1,10 @@
+Second-opinion review by a fresh independent opencode reviewer pass (free model `deepseek-v4.1-flash-free`), used in place of ChatGPT or a fresh incognito Claude chat, 29 December 2026. The reviewer read `work/goal.md`, `work/bank-summary.md`, `step-04-three-deliverables/work/claude/figures.csv`, `copperleaf/customers.csv` and `copperleaf/policies/credit-and-collections-policy.md`, and did not change any file.
+
+**Point 1 — Missing: the policy is described but not applied to the 2 November figures.** Quote: "The credit policy (sections 4 and 5) sets a reminder schedule, counted in days after the due date..." The summary tells the bank what the policy says in general, but not what it requires for the largest exposure on the date: Harbourline's INV-4141 is 72 days overdue, so the section 4.1 hold trigger is met (with the section 4.3 approval), and a final notice is due for INV-4141 and INV-4161 (58 days) under section 5.1. This is a real gap for a bank reading the summary. *How sure: high.*
+*Decision: accepted* — added the "Applied at 2 November 2026" paragraph to `bank-summary.md` with section 4.1, 4.3, 5.1 and 6.2 citations.
+
+**Point 2 — Checked: the age-band table reconciles and the disputed amount is excluded correctly.** Quote: "| Disputed — shown separately | 1,084.06 |" and "**Overdue total (1 to 90 days): 17,765.64.**" The bands 18,028.55 + 12,441.91 + 3,908.97 + 1,414.76 + 0.00 + 1,084.06 = 36,878.25, and the overdue total excludes the disputed line. *How sure: high.*
+*Decision: checked, not a problem.*
+
+**Point 3 — Checked: the largest exposure comparison is right.** Quote: "The largest customer balance is **Harbourline Hotels Group: 10,211.79**, against a credit limit of **25,000.00**. That is 40.8% of its credit limit and within it." Harbourline has the largest balance in `figures.csv`, `customers.csv` gives C001 a limit of 25,000, and 10,211.79 / 25,000 = 40.847%, which rounds to 40.85% at two decimals (40.8% at one) and is within the limit. *How sure: high.*
+*Decision: checked, not a problem — the arithmetic is right; the human check later changed 40.8% to 40.85% so every figure in the summary has two decimals.*
