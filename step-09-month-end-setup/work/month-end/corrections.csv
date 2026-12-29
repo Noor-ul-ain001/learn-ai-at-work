@@ -1,0 +1,6 @@
+payment_id,invoice_no,amount,confirmed_by,date,note
+PAY-9035,INV-4247,50.49,Rosa,2026-11-02,Part payment confirmed by files; 50.50 remains open on INV-4247 (Rosa decision).
+PAY-9036,INV-4242,281.05,Rosa,2026-11-02,Apply 281.05 to INV-4242; extra 120.00 held as unallocated per policy 8.1 (Rosa decision).
+PAY-9038,INV-4197,1395.69,Rosa,2026-11-02,Westgate remittance confirmed split payment (Rosa decision).
+PAY-9038,INV-4256,1442.92,Rosa,2026-11-02,Westgate remittance confirmed split payment (Rosa decision).
+PAY-9037,INV-4220,495.46,Ben,2026-11-02,Confirmed by phone with Riverside Deli; pays INV-4220 in full (Ben confirmation).
